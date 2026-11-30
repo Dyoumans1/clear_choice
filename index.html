@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clear Choice Window Cleaning | Hernando &amp; Pasco Counties, FL</title>
+  <meta name="description" content="Interior and exterior window cleaning, gutter cleaning, and hurricane shutter installation and removal in Hernando and Pasco Counties, Florida.">
+  <meta name="theme-color" content="#0d2b3a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:wdth,wght@50..150,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Clear Choice Window Cleaning, home">
+        <svg class="brand-svg" viewBox="0 0 300 64" aria-hidden="true">
+          <text class="bn" x="0" y="42" textLength="300" lengthAdjust="spacingAndGlyphs">CLEAR CHOICE</text>
+          <text class="bs" x="0" y="62" textLength="300" lengthAdjust="spacing">WINDOW CLEANING</text>
+        </svg>
+      </a>
+      <nav aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#work">Our work</a>
+        <a href="#area">Service area</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="call" href="tel:+13525859858">(352) 585-9858</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="sun" aria-hidden="true"></div>
+      <div class="wrap hero-copy">
+        <h1 id="hero-title">Clear, inside and out.</h1>
+        <p>Window cleaning, gutter cleaning, and hurricane shutter service for homes in Hernando and Pasco Counties.</p>
+        <div class="actions">
+          <a class="btn" href="#contact">Get a free estimate</a>
+          <a class="btn btn-line" href="tel:+13525859858">Call (352) 585-9858</a>
+        </div>
+      </div>
+      <canvas id="glass" aria-hidden="true"></canvas>
+      <p class="hint" aria-hidden="true">Wipe the rest of the glass clean</p>
+    </section>
+
+    <section id="services" class="services wrap" aria-labelledby="services-title">
+      <h2 id="services-title">What we do</h2>
+      <div class="rows">
+        <article class="row">
+          <h3>Window cleaning</h3>
+          <div>
+            <p>Interior and exterior glass, cleaned until you forget it’s there.</p>
+            <ul><li>Interior windows</li><li>Exterior windows</li></ul>
+          </div>
+        </article>
+        <article class="row">
+          <h3>Gutter cleaning</h3>
+          <div>
+            <p>Clogged gutters send water where it shouldn’t go. We clear them so it drains the way it should.</p>
+            <ul><li>Debris removal</li><li>Good to do before storm season</li></ul>
+          </div>
+        </article>
+        <article class="row">
+          <h3>Hurricane shutters</h3>
+          <div>
+            <p>We put your shutters up before the storm and take them down after.</p>
+            <ul><li>Installation</li><li>Removal</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" class="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <h2 id="work-title">On the job</h2>
+        <div class="gallery">
+          <figure class="ph tall"><img src="images/IMG_1485.jpeg" alt="Clear Choice cleaning a window" loading="lazy"></figure>
+          <figure class="ph"><img src="images/IMG_1495.jpeg" alt="Clear Choice cleaning a window" loading="lazy"></figure>
+          <figure class="ph"><img src="images/IMG_1753.jpeg" alt="Clear Choice cleaning a window" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="area" class="area wrap" aria-labelledby="area-title">
+      <h2 id="area-title">Serving Hernando and Pasco Counties</h2>
+      <p>Not sure if we cover your address? Call or send a message and we’ll tell you.</p>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div>
+          <h2 id="contact-title">Get a free estimate</h2>
+          <p>Tell us what needs cleaning and where. We’ll reply with next steps.</p>
+          <dl>
+            <dt>Phone</dt><dd><a href="tel:+13525859858">(352) 585-9858</a></dd>
+            <dt>Email</dt><dd><a href="mailto:clearchoicedylan@gmail.com">clearchoicedylan@gmail.com</a></dd>
+            <dt>Website</dt><dd><a href="https://clearchoiceflorida.com">clearchoiceflorida.com</a></dd>
+          </dl>
+        </div>
+        <form id="quote" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="quote">
+          <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
+          <div class="two">
+            <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="field"><label for="email">Email (optional)</label><input id="email" name="email" type="email" autocomplete="email"></div>
+          <div class="field">
+            <label for="service">Service</label>
+            <select id="service" name="service" required>
+              <option value="">Choose a service</option>
+              <option>Window cleaning</option>
+              <option>Gutter cleaning</option>
+              <option>Hurricane shutter installation</option>
+              <option>Hurricane shutter removal</option>
+              <option>More than one</option>
+            </select>
+          </div>
+          <div class="field"><label for="details">Details</label><textarea id="details" name="details" rows="4" placeholder="Town, number of windows, anything we should know"></textarea></div>
+          <button class="btn" type="submit">Send request</button>
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Clear Choice Window Cleaning. Serving Hernando and Pasco Counties.</p>
+      <p><a href="tel:+13525859858">(352) 585-9858</a> &nbsp; <a href="mailto:clearchoicedylan@gmail.com">clearchoicedylan@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
